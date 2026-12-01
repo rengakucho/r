@@ -886,5 +886,17 @@
     "title": "【これは楽しい】Google AI ProのGPU、使い道が思いつかない人へ。「ComfyUI」をインストールして5分、選ぶだけで絵が出た",
     "description": "Google AI Pro に毎月付いてくる Colab のポイントで ComfyUI を動かしました。L4 では処理の時間を足して約5分で最初の絵が出て、A100 なら5秒の動画が約2分。安い GPU を選ぶと損をする落とし穴も書きました。",
     "image": "img/0269.png"
+  },
+  "0272-x-reply": {
+    "url": "https://note.com/renkon40/n/nb73f5812b8fb",
+    "title": "【朗報】Antigravityの規約が変わり、Claude CodeやCodexから「agy」を呼べるようになりました",
+    "description": "Antigravity の規約と FAQ が書き換わり、Claude Code や Codex からログインのままの agy に仕事を頼む使い方が許可されました。いまもダメな4つと、前の記事の直し方がどうなるかをまとめます。",
+    "image": "img/0272.png"
+  },
+  "0272-x-article": {
+    "url": "https://note.com/renkon40/n/nb73f5812b8fb",
+    "title": "【朗報】Antigravityの規約が変わり、Claude CodeやCodexから「agy」を呼べるようになりました",
+    "description": "Antigravity の規約と FAQ が書き換わり、Claude Code や Codex からログインのままの agy に仕事を頼む使い方が許可されました。いまもダメな4つと、前の記事の直し方がどうなるかをまとめます。",
+    "image": "img/0272.png"
   }
 }
