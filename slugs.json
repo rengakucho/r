@@ -922,5 +922,29 @@
     "title": "【腑に落ちた】AIを時短にしか使えていない人へ。安宅和人さんの「AIでしか生み出せない価値」を読んだら、次の使い道の探し方が見えた",
     "description": "安宅和人さんの記事「AIでしか生み出せない価値とは何か」を読んで、「4つの壁」に自分の仕事を当てはめてみました。時短の次の AI の使い道を、どこから探せばよいかをまとめます。",
     "image": "img/0274.png"
+  },
+  "0271-yt-desc": {
+    "url": "https://note.com/renkon40/n/nf08eaf1823ad",
+    "title": "【目からウロコ】AIの絵の手足が増える…。「Google AI Pro」の画像AIで試したら、直す所はプロンプトの外にあった",
+    "description": "Google AI Pro で使える画像の AI 4つと GPT Image 2.6 で、キャラクターの足の本数を直す実験をした記録です。",
+    "image": "img/0271.png"
+  },
+  "0271-x-reply": {
+    "url": "https://note.com/renkon40/n/nf08eaf1823ad",
+    "title": "【目からウロコ】AIの絵の手足が増える…。「Google AI Pro」の画像AIで試したら、直す所はプロンプトの外にあった",
+    "description": "Google AI Pro で使える画像の AI 4つと GPT Image 2.6 で、キャラクターの足の本数を直す実験をした記録です。",
+    "image": "img/0271.png"
+  },
+  "0271-yt-pin": {
+    "url": "https://note.com/renkon40/n/nf08eaf1823ad",
+    "title": "【目からウロコ】AIの絵の手足が増える…。「Google AI Pro」の画像AIで試したら、直す所はプロンプトの外にあった",
+    "description": "Google AI Pro で使える画像の AI 4つと GPT Image 2.6 で、キャラクターの足の本数を直す実験をした記録です。",
+    "image": "img/0271.png"
+  },
+  "0271-x-article": {
+    "url": "https://note.com/renkon40/n/nf08eaf1823ad",
+    "title": "【目からウロコ】AIの絵の手足が増える…。「Google AI Pro」の画像AIで試したら、直す所はプロンプトの外にあった",
+    "description": "Google AI Pro で使える画像の AI 4つと GPT Image 2.6 で、キャラクターの足の本数を直す実験をした記録です。",
+    "image": "img/0271.png"
   }
 }
