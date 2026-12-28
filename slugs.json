@@ -1078,5 +1078,17 @@
     "title": "【試すなら今】ChatGPTに課金しても上限で仕事が止まる人へ。重い作業を「dots」に任せたら、枠は残り99%のままだった",
     "description": "ChatGPT の「dots」に、仕事の資料などの重い作業を任せて、1週間の枠が減るかを測りました。まねできる2通のプロンプトと、枠が減ってしまう頼み方もまとめています。",
     "image": "img/0290.png"
+  },
+  "0292-x-reply": {
+    "url": "https://note.com/renkon40/n/n5e55d7e9fcbb",
+    "title": "Claudeの「考える深さ」、標準のままで足りる？",
+    "description": "Opus 5.6とSonnet 5.6に、4つの仕事を4段階の深さで任せた結果をNoteにまとめました。",
+    "image": "img/0292.png"
+  },
+  "0292-x-article": {
+    "url": "https://note.com/renkon40/n/n5e55d7e9fcbb",
+    "title": "Claudeの「考える深さ」、標準のままで足りる？",
+    "description": "Opus 5.6とSonnet 5.6に、4つの仕事を4段階の深さで任せた結果をNoteにまとめました。",
+    "image": "img/0292.png"
   }
 }
